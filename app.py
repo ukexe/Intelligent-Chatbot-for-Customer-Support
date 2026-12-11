@@ -3,7 +3,7 @@ import csv
 from collections import defaultdict
 from flask import *
 from flask_ngrok import run_with_ngrok
-app = Flask(_name_)
+app = Flask(__name__)
 
 # Your existing code for preprocessing and bot interaction
 #function for preprocessing the datas
@@ -92,3 +92,4 @@ def chat():
 
 run_with_ngrok(app)
 app.run()
+
